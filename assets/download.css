@@ -1,0 +1,9 @@
+.download {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+  margin-top: 18px;
+}
+.download img { display: block; width: auto; height: 44px; }
+.hero .sub { opacity: 0.95; }
