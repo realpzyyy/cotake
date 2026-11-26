@@ -1,0 +1,18 @@
+.download { display:flex; flex-wrap:wrap; gap:12px; margin-top:18px; }
+.download img { display:block; height:44px; width:auto; }
+.hero-body { padding-top:24px; }
+.hero .lead { opacity:1; }
+.support-link a { color:#fff; text-decoration:underline; }
+.mode-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.mode-grid .card { margin:0; }
+figure { margin:20px 0; }
+figure img { display:block; max-width:100%; height:auto; border-radius:16px; }
+figure .screen { width:240px; margin:auto; }
+figcaption { color:var(--muted); font-size:14px; margin-top:8px; }
+.table-scroll { overflow-x:auto; }
+table { border-collapse:collapse; width:100%; }
+th,td { padding:12px 8px; text-align:left; vertical-align:top; border-bottom:1px solid var(--line); }
+th { font-weight:600; }
+.filing { width:100%; }
+section[id] { scroll-margin-top:16px; }
+@media(max-width:640px) { .mode-grid { grid-template-columns:1fr; } .topbar { align-items:flex-start; } .pills a { padding:4px 8px; } .hero h1 { font-size:26px; } }
