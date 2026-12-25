@@ -189,6 +189,9 @@ p { margin: 10px 0; }
 .policy ul { padding-left: 1.2em; margin: 10px 0; }
 .policy li { margin: 10px 0; }
 .policy li::marker { color: var(--accent); }
+.sdk-table { overflow-x: auto; }
+.sdk-table table { width: 100%; min-width: 44rem; border-collapse: collapse; }
+.sdk-table th, .sdk-table td { padding: 8px; border-bottom: 1px solid var(--line); text-align: start; vertical-align: top; }
 .intro { color: var(--muted); }
 
 footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--muted); font-size: 14px; }
