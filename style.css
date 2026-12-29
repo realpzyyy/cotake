@@ -170,7 +170,7 @@ p { margin: 10px 0; }
   background: var(--accent-soft); stroke: var(--accent); fill: none;
   stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;
 }
-.hl h3 { font-size: 16px; margin: 12px 0 4px; }
+.hl :is(h2,h3) { font-size: 16px; margin: 12px 0 4px; }
 .hl p { margin: 0; color: var(--muted); font-size: 14.5px; line-height: 1.6; }
 .toc ol { margin: 0; padding: 0; list-style: none; columns: 2; column-gap: 24px; }
 .toc li { margin: 0; padding: 4px 0; break-inside: avoid; }
@@ -189,6 +189,9 @@ p { margin: 10px 0; }
 .policy ul { padding-left: 1.2em; margin: 10px 0; }
 .policy li { margin: 10px 0; }
 .policy li::marker { color: var(--accent); }
+.sdk-table { overflow-x: auto; }
+.sdk-table table { width: 100%; min-width: 44rem; border-collapse: collapse; }
+.sdk-table th, .sdk-table td { padding: 8px; border-bottom: 1px solid var(--line); text-align: start; vertical-align: top; }
 .intro { color: var(--muted); }
 
 footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--muted); font-size: 14px; }
@@ -205,7 +208,7 @@ footer nav { display: flex; gap: 16px; flex-wrap: wrap; }
   .highlights { grid-template-columns: 1fr; gap: 10px; }
   .hl { display: grid; grid-template-columns: 40px 1fr; column-gap: 14px; align-items: start; padding: 16px; }
   .hl svg { grid-row: span 2; }
-  .hl h3 { margin: 0 0 2px; line-height: 1.4; }
+  .hl :is(h2,h3) { margin: 0 0 2px; line-height: 1.4; }
   .toc ol { columns: 1; }
   .contact .actions { width: 100%; }
   .contact .btn { flex: 1; }
